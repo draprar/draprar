@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/walery-000000?style=for-the-badge&logo=globe&logoColor=white)](https://walery.onrender.com)
+[![Portfolio](https://img.shields.io/badge/walery-000000?style=for-the-badge&logo=globe&logoColor=white)](https://jedzien.pl)
 
 **Python · Data · ML · Django · APIs · Desktop apps**
 
