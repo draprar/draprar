@@ -1,12 +1,12 @@
 <div align="center">
 
-# Walery
+[![Portfolio](https://img.shields.io/badge/walery-000000?style=for-the-badge&logo=globe&logoColor=white)](https://walery.onrender.com)
 
 **Python · Data · ML · Django · APIs · Desktop apps**
 
-[![Portfolio](https://img.shields.io/badge/walery-000000?style=for-the-badge&logo=globe&logoColor=white)](https://walery.onrender.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/draprar)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/bazgrollin/)
+I turn messy problems into usable products.
+
+🟢 Open to Python, Data & Automation opportunities
 
 </div>
 
@@ -14,17 +14,7 @@
 
 ## About
 
-Hi, I’m Walery — I build data products, automation tools and backend applications. 
-
-Currently open to Python, Data and Automation opportunities.
-
-I primarily work on:
-- data and ML pipelines
-- desktop applications
-- full-stack Django projects
-- API services
-
-I enjoy solving messy problems and turning them into usable products.
+I build data and ML pipelines, automation tools, API services, full-stack Django apps and desktop software.
 
 Outside tech: combat sports, art and books.
 
@@ -59,7 +49,8 @@ Outside tech: combat sports, art and books.
 ---
 
 <div align="center">
-
-![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=draprar&theme=github_dark)
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=draprar&theme=github_dark">
+    <img alt="GitHub Stats" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=draprar&theme=github">
+  </picture>
 </div>
